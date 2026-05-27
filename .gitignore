@@ -1,0 +1,19 @@
+# Android / Gradle
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+android/*.iml
+android/captures/
+.gradle/
+build/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.log
+
+# local dev server / node (not part of the project)
+node_modules/
+server.js

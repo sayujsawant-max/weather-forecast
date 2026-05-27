@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Weather Diorama</string>
+    <string name="wallpaper_label">Weather Diorama</string>
+    <string name="wallpaper_desc">A live 3D city diorama that reacts to your local weather — sun, rain, snow, fog and a starlit night.</string>
+</resources>

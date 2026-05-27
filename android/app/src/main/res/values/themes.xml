@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The Compose UI draws everything; we only need a translucent, no-action-bar
+         shell so the WebView diorama can run edge to edge behind the status bar. -->
+    <style name="Theme.WeatherDiorama" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowBackground">@color/diorama_sky</item>
+    </style>
+</resources>

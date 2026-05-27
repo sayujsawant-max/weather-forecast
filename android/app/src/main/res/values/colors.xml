@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Matches the daytime sky horizon so the first frame before the
+         WebGL canvas paints blends in rather than flashing white. -->
+    <color name="diorama_sky">#BFE3F2</color>
+</resources>

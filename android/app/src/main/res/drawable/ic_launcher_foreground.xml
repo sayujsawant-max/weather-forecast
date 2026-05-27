@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- sun -->
+    <path android:fillColor="#FFD27D" android:pathData="M74,34m-9,0a9,9 0,1 1,18 0a9,9 0,1 1,-18 0" />
+    <!-- little skyline cluster, centered in the adaptive safe zone -->
+    <path android:fillColor="#E7654C" android:pathData="M36,74L36,52L46,52L46,74Z" />
+    <path android:fillColor="#F2F0E9" android:pathData="M48,74L48,44L58,44L58,74Z" />
+    <path android:fillColor="#5C8BC4" android:pathData="M60,74L60,56L70,56L70,74Z" />
+    <path android:fillColor="#3F6F52" android:pathData="M32,74L76,74L76,78L32,78Z" />
+</vector>
